@@ -104,3 +104,5 @@ coelum -> caelum
 Hyberniae -> Hiberniae
 pna -> na (e.g. columpna, alumpnī)
 edificavit -> aedificavit
+Findluag -> Finloch
+Findlōga -> Finlocha
