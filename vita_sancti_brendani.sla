@@ -190,14 +190,14 @@
         <PAGE PAGEXPOS="712.0008" PAGEYPOS="25812.1008" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="36" BORDERTOP="36" BORDERBOTTOM="36" NUM="62" NAM="" MNAM="Vocab right" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
         <PAGE PAGEXPOS="100.0008" PAGEYPOS="26644.104" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="36" BORDERTOP="36" BORDERBOTTOM="36" NUM="63" NAM="" MNAM="Latin left" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
         <PAGE PAGEXPOS="712.0008" PAGEYPOS="26644.104" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="36" BORDERTOP="36" BORDERBOTTOM="36" NUM="64" NAM="" MNAM="Vocab right" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
-        <MASTEROBJECT XPOS="136.0008" YPOS="776.0016" OwnPage="2" ItemID="1436879201" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Latin left" gXpos="1601740.0008" gYpos="3897819126751.01" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+        <MASTEROBJECT XPOS="136.0008" YPOS="776.0016" OwnPage="2" ItemID="1436879201" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Latin left" gXpos="1601740.0008" gYpos="3898146403530.38" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <var name="pgno" FONTSIZE="12"/>
                 <trail ALIGN="1"/>
             </StoryText>
         </MASTEROBJECT>
-        <MASTEROBJECT XPOS="154.0008" YPOS="776.0016" OwnPage="3" ItemID="1436905297" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Vocab right" gXpos="42621698530.0008" gYpos="3897570083287.52" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+        <MASTEROBJECT XPOS="154.0008" YPOS="776.0016" OwnPage="3" ItemID="1436905297" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Vocab right" gXpos="42636288610.0008" gYpos="3897897360066.89" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <var name="pgno" FONTSIZE="12"/>
@@ -5706,6 +5706,205 @@
                 <ITEXT CH="vēnit: it came; 3rd person singular perfect from veniō, venīre, vēnī, ventum"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="vīta: life; singular feminine nominative from vīta, vītae"/>
+                <trail PARENT="Vocab"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="136.0008" YPOS="20856.0816" OwnPage="49" ItemID="243189954" PTYPE="4" WIDTH="522" HEIGHT="351" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 351 L0 351 L0 0 Z" copath="M0 0 L522 0 L522 351 L0 351 L0 0 Z" gXpos="136.0008" gYpos="20856.0816" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <para/>
+                <ITEXT CH="Versiō Orīginālis"/>
+                <para PARENT="Chapter Heading"/>
+                <para PARENT="Chapter Heading"/>
+                <ITEXT FONT="DejaVu Serif Bold" CH="Caput 1 Sānctus Brendānus Nāscitur"/>
+                <para PARENT="Latin"/>
+                <tab/>
+                <ITEXT CH="Nātus est beātissimus Brendānus Abbās in zephyriā Mumenensī plagā, in regiōne quae dīcitur Kyarragi quae gēns est circā ōrās littoris Hiberniae contrā sōlis occāsum; cuius pater Finloch nōmine erat fidēlis, quī cum uxōre suā in lēgitimō mātrimōniō sub cōnfessiōne Ercī Episcopī vīvēbat. Māter iam Sānctī Brendānī antequam nātus ipse esset vīdit vīsiōnem, id est, sinum suum aurō obrizō plēnum et mamillās suās magnō radiantēs splendōre. Et hanc vīsiōnem nārrāns Sānctō Ercō Episcopō, interpretātus est eam dīcēns: Ō mulier beāta, homō magnae fēlīcitātis, plēnus Spīritū Sānctō, ex tē siquidem nāscētur. Quod nōn post multum tempus in Sānctō Brendānō complētum est."/>
+                <para PARENT="Latin"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="766.0008" YPOS="20856.0816" OwnPage="50" ItemID="268523586" PTYPE="4" WIDTH="522" HEIGHT="720" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 720 L0 720 L0 0 Z" copath="M0 0 L522 0 L522 720 L0 720 L0 0 Z" gXpos="766.0008" gYpos="20856.0816" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CH="abbās: abbot; singular masculine nominative from abbās, abbātis"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="antequam: before"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="aurō: gold; singular neuter ablative from aurum, aurī"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="beāta: blessed; singular feminine nominative from beātus, beāta, beātum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="beātissimus: very blessed; singular masculine nominative from beātus, beāta, beātum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="Brendānī: of St. Brendan of Clonfert (c. AD 484 – c. 577); singular masculine genitive from Brendānus, Brendānī"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="Brendānō: St. Brendan of Clonfert (c. AD 484 – c. 577); singular masculine ablative from Brendānus, Brendānī"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="Brendānus: St. Brendan of Clonfert (c. AD 484 – c. 577); singular masculine nominative from Brendānus, Brendānī"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="caput: chapter; singular neuter nominative from caput, capitis"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="circā: around"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="complētum: complētum est = it was completed, fulfilled; singular neuter nominative participle from compleō, complēre, complēvī, complētum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="cōnfessiōne: confession; singular feminine ablative from cōnfessiō, cōnfessiōnis"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="contrā: against"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="cuius: whose; singular masculine genitive from quī"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="cum: with"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="dīcēns: saying; singular masculine nominative participle from dīcō, dīcere, dīxī, dictum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="dīcitur: it is called; 3rd person singular present passive from dīcō, dīcere, dīxī, dictum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="eam: it; singular feminine accusative from is, ea, id"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="episcopī: bishop's; singular masculine genitive from episcopus, episcopī"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="episcopō: bishop; singular masculine dative from episcopus, episcopī"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="erat: he was; 3rd person singular imperfect from sum, esse, fuī, futūrum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="Ercī: of St. Erc of Slane; singular masculine genitive from Ercus, Ercī"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="Ercō: St. Erc of Slane; singular masculine dative from Ercus, Ercī"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="esset: he was; 3rd person singular imperfect subjunctive from sum, esse, fuī, futūrum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="est: he/it is; 3rd person singular present from sum, esse, fuī, futūrum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="et: and"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="ex: from"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="fēlīcitātis: of fruitfulness; singular feminine genitive from fēlīcitās, fēlīcitātis"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="fidēlis: faithful person; singular masculine nominative from fidēlis, fidēlis"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="Finloch: Finloch, the father of St. Brendan of Clonfert; singular masculine nominative from Finloch, Finlocha"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="gēns: people, nation; singular feminine nominative from gēns, gentis"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="hanc: this; singular feminine accusative from hic, haec, hoc"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="Hiberniae: Ireland's; singular feminine genitive from Hibernia, Hiberniae"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="homō: man; singular masculine nominative from homō, hominis"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="iam: now"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="id: it; singular neuter nominative from is, ea, id"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="in: in, on"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="interpretātus: interpretātus est = he interpreted; singular masculine nominative participle from interpretor, interpretārī, interpretātum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="ipse: he himself; singular masculine nominative from ipse, ipsa, ipsum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="Kyarragi: Kerry, a region in western Ireland; singular masculine nominative from Kyarragi"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="lēgitimō: lawful; singular neuter ablative from lēgitimus, lēgitima, lēgitimum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="littoris: shore's; singular neuter genitive from littus, littoris"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="magnae: of great; singular feminine genitive from magnus, magna, magnum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="magnō: big, large, great; singular masculine ablative from magnus, magna, magnum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="mamillās: breasts; plural feminine accusative from mamilla, mamillae"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="māter: mother; singular feminine nominative from māter, mātris"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="mātrimōniō: marriage; singular neuter ablative from mātrimōnium, mātrimōniī"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="mulier: woman; singular feminine nominative from mulier, mulieris"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="multum: much; singular neuter accusative from multus, multa, multum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="Mumenensī: of Munster, Ireland; singular masculine genitive from Mumenensī, Mumenensium"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="nārrāns: narrating; singular feminine nominative participle from nārrō, nārrāre, nārrāvī, nārrātum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="nāscētur: he will be born; 3rd person singular future from nāscor, nāscī, nātum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="nāscitur: he is born; 3rd person singular present from nāscor, nāscī, nātum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="nātus: nātus esset = he had been born; singular masculine nominative participle from nāscor, nāscī, nātum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="Nātus: nātus est = he was born; singular masculine nominative participle from nāscor, nāscī, nātum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="nōmine: name; singular neuter ablative from nōmen, nōminis"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="nōn: not"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="Ō: O (interjection of address)"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="obrizō: refined; singular neuter ablative from obrizus, obriza, obrizum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="occāsum: setting; singular masculine accusative from occāsus, occāsūs"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="ōrās: borders; plural feminine accusative from ōra, ōrae"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="pater: father; singular masculine nominative from pater, patris"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="plagā: shore; singular feminine ablative from plaga, plagae"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="plēnum: full; singular masculine accusative from plēnus, plēna, plēnum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="plēnus: full; singular masculine nominative from plēnus, plēna, plēnum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="post: after"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="quae: which; singular feminine nominative from quī"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="quī: who; singular masculine nominative from quī"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="Quod: which; singular neuter nominative from quī"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="radiantēs: shining; plural feminine accusative participle from radiō, radiāre, radiāvī, radiātum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="regiōne: region; singular feminine ablative from regiō, regiōnis"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="sānctī: saint's; singular masculine genitive from sānctus, sānctī"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="sānctō: holy or saint; singular masculine dative from sānctus, sāncta, sānctum or singular masculine ablative from sānctus, sāncta, sānctum or singular masculine ablative from sānctus, sānctī"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="sānctus: saint; singular masculine nominative from sānctus, sānctī"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="sinum: womb; singular masculine accusative from sinus, sinūs"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="siquidem: therefore"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="sōlis: sun's; singular masculine genitive from sōl, sōlis"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="spīritū: spirit; singular masculine ablative from spīritus, spīritūs"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="splendōre: splendor; singular masculine ablative from splendor, splendōris"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="suā: his; singular feminine ablative from suus"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="suās: her; plural feminine accusative from suus"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="sub: under"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="suum: her; singular masculine accusative from suus"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="tē: you; singular common ablative from tū"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="tempus: time; singular neuter accusative from tempus, temporis"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="uxōre: wife; singular feminine ablative from uxor, uxōris"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="vīdit: she saw; 3rd person singular perfect from videō, vidēre, vīdī, vīsum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="vīsiōnem: vision; singular feminine accusative from vīsiō, vīsiōnis"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="vīvēbat: he was living; 3rd person singular imperfect from vīvō, vīvere, vīxī, vīctum"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="zephyriā: western; singular feminine ablative from zephyrius, zephyria, zephyrium"/>
                 <trail PARENT="Vocab"/>
             </StoryText>
         </PAGEOBJECT>
