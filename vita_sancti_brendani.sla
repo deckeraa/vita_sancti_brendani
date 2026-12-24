@@ -252,14 +252,14 @@
         <PAGE PAGEXPOS="712.0008" PAGEYPOS="51604.2" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="36" BORDERTOP="36" BORDERBOTTOM="36" NUM="124" NAM="" MNAM="Vocab right" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
         <PAGE PAGEXPOS="100.0008" PAGEYPOS="52436.2032" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="36" BORDERTOP="36" BORDERBOTTOM="36" NUM="125" NAM="" MNAM="Latin left" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
         <PAGE PAGEXPOS="712.0008" PAGEYPOS="52436.2032" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="36" BORDERTOP="36" BORDERBOTTOM="36" NUM="126" NAM="" MNAM="Vocab right" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
-        <MASTEROBJECT XPOS="136.0008" YPOS="776.0016" OwnPage="2" ItemID="1063359320" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Latin left" gXpos="1601740.0008" gYpos="3928503546221.37" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+        <MASTEROBJECT XPOS="136.0008" YPOS="776.0016" OwnPage="2" ItemID="1063359320" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Latin left" gXpos="1601740.0008" gYpos="3929176150920.48" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <var name="pgno" FONTSIZE="12"/>
                 <trail ALIGN="1"/>
             </StoryText>
         </MASTEROBJECT>
-        <MASTEROBJECT XPOS="154.0008" YPOS="776.0016" OwnPage="3" ItemID="1063366216" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Vocab right" gXpos="43456319038.0008" gYpos="3928254502757.87" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+        <MASTEROBJECT XPOS="154.0008" YPOS="776.0016" OwnPage="3" ItemID="1063366216" PTYPE="4" WIDTH="522" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L522 0 L522 18 L0 18 L0 0 Z" copath="M0 0 L522 0 L522 18 L0 18 L0 0 Z" OnMasterPage="Vocab right" gXpos="43471779994.0008" gYpos="3928927107456.98" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <var name="pgno" FONTSIZE="12"/>
@@ -428,7 +428,7 @@
                 <tab/>
                 <ITEXT CH="Sānctus Brendānus nātus est in Hiberniā. Pater Brendānī erat vir nōmine Finloch. Finloch et uxor sua vīvēbant in Hiberniā. Episcopus eius erat Sānctus Ercus. Antequam"/>
                 <ITEXT FEATURES="inherit superscript" CH="1"/>
-                <ITEXT CH=" nātus esset, māter Sānctī Brendānī vīdit vīsiōnem. In vīsiōne, uterus suus lūcēbat quasi aurum. Māter nārrāvit hanc vīsiōnem Sānctō Ercō. Sānctus Ercus interpretātus est vīsiōnem. Sānctus Ercus dīxit: homō plēnus Spīritū Sānctō nāscētur ex tē. Et nōn post multum tempus, Sānctus Brendānus nātus est."/>
+                <ITEXT CH=" nātus esset, māter Sānctī Brendānī vīdit vīsiōnem. In vīsiōne, uterus suus lūcēbat quasi aurum. Māter nārrāvit hanc vīsiōnem Sānctō Ercō. Sānctus Ercus interpretātus est vīsiōnem. Sānctus Ercus dīxit: &quot;Homō plēnus Spīritū Sānctō nāscētur ex tē.&quot; Et nōn post multum tempus, Sānctus Brendānus nātus est."/>
                 <para PARENT="Latin"/>
                 <para PARENT="Latin"/>
                 <ITEXT FONT="DejaVu Serif Bold" CH="Caput 2 Prophētātiō Beccī"/>
@@ -1235,7 +1235,7 @@
                 <tab/>
                 <ITEXT CH="Pater puellae dīxit Sānctō Ercō: &quot;Puer tuus pulsāvit fīliam meam.&quot; Sānctus Ercus increpāvit Sānctum Brendānum et dīxit: &quot;Cūr pulsāvistī puellam? Nōn causā"/>
                 <ITEXT FEATURES="inherit superscript" CH="1"/>
-                <ITEXT CH=" peccātī voluit tēcum lūdere, sed causā iōcunditātis.&quot; Sānctus Brendānus respondit: &quot;Pulsāvī puellam, nōn causā peccātī, sed quia voluī legere sōlum.&quot;. Ercus respondit: &quot;Age poenitentiam&quot;. Puer sānctus respondit: &quot;dīc quid vīs pater, et ego illud implēbō.&quot; Ercus dīxit: &quot;Manē in illā spēluncā ūsque māne, sōlus in dīvīnīs laudibus.&quot; Sānctus Brendānus iit in spēluncam et mānsit ūsque māne. Brendānus cantābat Psalmōs et hymnōs Deō. Per noctem, Sānctus Ercus sedēbat prope spēluncam et vidēbat chorōs angelicōs inter illam spēluncam et caelum. In māne, revertērunt ad currum et laudābant Deum."/>
+                <ITEXT CH=" peccātī voluit tēcum lūdere, sed causā iōcunditātis.&quot; Sānctus Brendānus respondit: &quot;Pulsāvī puellam, nōn causā peccātī, sed quia voluī legere sōlum.&quot; Ercus respondit: &quot;Age poenitentiam.&quot; Puer sānctus respondit: &quot;dīc quid vīs pater, et ego illud implēbō.&quot; Ercus dīxit: &quot;Manē in illā spēluncā ūsque māne, sōlus in dīvīnīs laudibus.&quot; Sānctus Brendānus iit in spēluncam et mānsit ūsque māne. Brendānus cantābat Psalmōs et hymnōs Deō. Per noctem, Sānctus Ercus sedēbat prope spēluncam et vidēbat chorōs angelicōs inter illam spēluncam et caelum. In māne, revertērunt ad currum et laudābant Deum."/>
                 <para PARENT="Latin"/>
             </StoryText>
             <PageItemAttributes>
@@ -1246,7 +1246,7 @@
             <StoryText>
                 <DefaultStyle/>
                 <ITEXT FEATURES="inherit superscript" CH="1"/>
-                <ITEXT CH="Not for the cause of sin did she want to play with you, but for the cause of playfulness/delight."/>
+                <ITEXT FONT="DejaVu Serif Italic" CH="Not for the cause of sin did she want to play with you, but for the cause of playfulness/delight."/>
                 <trail PARENT="footnotes"/>
             </StoryText>
         </PAGEOBJECT>
